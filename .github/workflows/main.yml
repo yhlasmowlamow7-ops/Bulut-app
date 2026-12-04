@@ -1,0 +1,73 @@
+
+name: Bulut TV APK Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    name: Build Bulut TV APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: GitHub repository-ni aç
+        uses: actions/checkout@v4
+
+      - name: ZIP faýlyny barla we aç
+        run: |
+          if [ ! -f Bulut-TV-starter.zip ]; then
+            echo "Bulut-TV-starter.zip tapylmady!"
+            exit 1
+          fi
+          mkdir starter
+          unzip -q Bulut-TV-starter.zip -d starter
+
+      - name: Node.js sazla
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Java sazla
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: React Native Android taslamasyny döret
+        run: |
+          npx @react-native-community/cli@latest init BulutTV --version 0.81.0 --skip-install
+
+      - name: ZIP-däki kodlary taslama geçir
+        run: |
+          cp -R starter/src BulutTV/
+          cp starter/app.json BulutTV/
+          cp starter/index.js BulutTV/
+          cp starter/tsconfig.json BulutTV/
+
+          node -e "
+          const fs = require('fs');
+          const base = JSON.parse(fs.readFileSync('BulutTV/package.json'));
+          const extra = JSON.parse(fs.readFileSync('starter/package.json'));
+          base.dependencies = {...base.dependencies, ...extra.dependencies};
+          base.devDependencies = {...base.devDependencies, ...extra.devDependencies};
+          fs.writeFileSync('BulutTV/package.json', JSON.stringify(base, null, 2));
+          "
+
+      - name: Paketleri gur
+        working-directory: BulutTV
+        run: npm install
+
+      - name: Android APK ýygnamak
+        working-directory: BulutTV/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: APK faýlyny sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bulut-TV-APK
+          path: BulutTV/android/app/build/outputs/apk/debug/app-debug.apk
