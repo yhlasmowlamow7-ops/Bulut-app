@@ -14,7 +14,7 @@ jobs:
   build:
     name: Build Bulut TV APK
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
 
     steps:
       - name: GitHub repository-ni aç
@@ -24,7 +24,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       - name: Java sazla
         uses: actions/setup-java@v4
@@ -32,7 +31,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: ZIP faýlyny aç
+      - name: ZIP faýlyny barla we aç
         shell: bash
         run: |
           set -e
@@ -45,7 +44,7 @@ jobs:
           mkdir -p starter
           unzip -oq Bulut-TV-starter.zip -d starter
 
-          echo "ZIP faýly üstünlikli açyldy."
+          echo "ZIP üstünlikli açyldy."
 
       - name: ZIP içindäki taslamany tap
         shell: bash
@@ -68,19 +67,19 @@ jobs:
           done < <(find starter -name package.json -not -path '*/node_modules/*')
 
           if [ -z "$STARTER_DIR" ]; then
-            echo "ERROR: Gerekli taslama faýllary tapylmady!"
-            find starter -maxdepth 4 -type f
+            echo "ERROR: Taslamanyň zerur faýllary tapylmady!"
+            find starter -maxdepth 5 -type f
             exit 1
           fi
 
           echo "STARTER_DIR=$STARTER_DIR" >> "$GITHUB_ENV"
           echo "Taslama tapyldy: $STARTER_DIR"
 
-      - name: React Native Android taslamasyny döret
+      - name: React Native taslamasyny döret
         run: |
           npx @react-native-community/cli@latest init BulutTV --version 0.81.0 --skip-install
 
-      - name: ZIP-däki kodlary geçirmek
+      - name: ZIP kodlaryny geçirmek
         shell: bash
         run: |
           set -e
@@ -89,6 +88,14 @@ jobs:
           cp "$STARTER_DIR/app.json" BulutTV/
           cp "$STARTER_DIR/index.js" BulutTV/
           cp "$STARTER_DIR/tsconfig.json" BulutTV/
+
+          if [ -d "$STARTER_DIR/assets" ]; then
+            cp -R "$STARTER_DIR/assets" BulutTV/
+          fi
+
+          if [ -f "$STARTER_DIR/babel.config.js" ]; then
+            cp "$STARTER_DIR/babel.config.js" BulutTV/
+          fi
 
           node <<'NODE'
           const fs = require('fs');
@@ -99,67 +106,34 @@ jobs:
           const base = JSON.parse(fs.readFileSync(basePath, 'utf8'));
           const extra = JSON.parse(fs.readFileSync(extraPath, 'utf8'));
 
-          const reactVersion = base.dependencies.react;
-          const rnVersion = base.dependencies['react-native'];
+          const react = base.dependencies.react;
+          const rn = base.dependencies['react-native'];
 
           base.dependencies = {
             ...base.dependencies,
             ...extra.dependencies
           };
 
-          // React Native template wersiýalaryny sakla
-          base.dependencies.react = reactVersion;
-          base.dependencies['react-native'] = rnVersion;
+          base.devDependencies = {
+            ...base.devDependencies,
+            ...extra.devDependencies
+          };
+
+          base.dependencies.react = react;
+          base.dependencies['react-native'] = rn;
 
           fs.writeFileSync(
             basePath,
             JSON.stringify(base, null, 2) + '\n'
           );
 
-          console.log('Package.json sazlandy.');
-          console.log('React:', reactVersion);
-          console.log('React Native:', rnVersion);
+          console.log('Paketler sazlandy.');
           NODE
 
       - name: Paketleri gur
         working-directory: BulutTV
-        run: npm install
-
-      - name: React Native Codegen düzedişi
-        working-directory: BulutTV
-        shell: bash
         run: |
-          set -e
-
-          FILE="node_modules/@react-native/codegen/lib/parsers/typescript/components/commands.js"
-
-          if [ ! -f "$FILE" ]; then
-            echo "ERROR: Codegen faýly tapylmady!"
-            exit 1
-          fi
-
-          node <<'NODE'
-          const fs = require('fs');
-
-          const file = 'node_modules/@react-native/codegen/lib/parsers/typescript/components/commands.js';
-          let code = fs.readFileSync(file, 'utf8');
-
-          const oldText =
-            "firstParam.typeAnnotation.typeName.right?.name === 'ElementRef'";
-
-          const newText =
-            "(firstParam.typeAnnotation.typeName.right?.name === 'ElementRef' || firstParam.typeAnnotation.typeName.right?.name === 'ComponentRef')";
-
-          if (code.includes(newText)) {
-            console.log('Codegen düzedişi eýýäm bar.');
-          } else if (code.includes(oldText)) {
-            code = code.replace(oldText, newText);
-            fs.writeFileSync(file, code);
-            console.log('Codegen düzedişi üstünlikli ulanyldy.');
-          } else {
-            throw new Error('Codegen çeşmesinde garaşylan setir tapylmady.');
-          }
-          NODE
+          npm install --legacy-peer-deps
 
       - name: Android APK ýygnamak
         working-directory: BulutTV/android
@@ -167,18 +141,18 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug
 
-      - name: APK faýlyny barlamak
+      - name: APK faýlyny barla
         run: |
           APK="BulutTV/android/app/build/outputs/apk/debug/app-debug.apk"
 
           if [ ! -f "$APK" ]; then
-            echo "ERROR: APK faýly döredilmedi!"
+            echo "ERROR: APK döredilmedi!"
             exit 1
           fi
 
           ls -lh "$APK"
 
-      - name: APK faýlyny saklamak
+      - name: APK faýlyny sakla
         uses: actions/upload-artifact@v4
         with:
           name: Bulut-TV-APK
