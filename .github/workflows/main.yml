@@ -7,28 +7,24 @@ on:
     branches:
       - main
 
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Build Bulut TV APK
     runs-on: ubuntu-latest
+    timeout-minutes: 45
 
     steps:
       - name: GitHub repository-ni aç
         uses: actions/checkout@v4
 
-      - name: ZIP faýlyny barla we aç
-        run: |
-          if [ ! -f Bulut-TV-starter.zip ]; then
-            echo "Bulut-TV-starter.zip tapylmady!"
-            exit 1
-          fi
-          mkdir starter
-          unzip -q Bulut-TV-starter.zip -d starter
-
       - name: Node.js sazla
         uses: actions/setup-node@v4
         with:
           node-version: 20
+          cache: npm
 
       - name: Java sazla
         uses: actions/setup-java@v4
@@ -36,38 +32,156 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: ZIP faýlyny aç
+        shell: bash
+        run: |
+          set -e
+
+          if [ ! -f Bulut-TV-starter.zip ]; then
+            echo "ERROR: Bulut-TV-starter.zip tapylmady!"
+            exit 1
+          fi
+
+          mkdir -p starter
+          unzip -oq Bulut-TV-starter.zip -d starter
+
+          echo "ZIP faýly üstünlikli açyldy."
+
+      - name: ZIP içindäki taslamany tap
+        shell: bash
+        run: |
+          set -e
+
+          STARTER_DIR=""
+
+          while IFS= read -r file; do
+            dir="$(dirname "$file")"
+
+            if [ -d "$dir/src" ] &&
+               [ -f "$dir/package.json" ] &&
+               [ -f "$dir/app.json" ] &&
+               [ -f "$dir/index.js" ] &&
+               [ -f "$dir/tsconfig.json" ]; then
+              STARTER_DIR="$dir"
+              break
+            fi
+          done < <(find starter -name package.json -not -path '*/node_modules/*')
+
+          if [ -z "$STARTER_DIR" ]; then
+            echo "ERROR: Gerekli taslama faýllary tapylmady!"
+            find starter -maxdepth 4 -type f
+            exit 1
+          fi
+
+          echo "STARTER_DIR=$STARTER_DIR" >> "$GITHUB_ENV"
+          echo "Taslama tapyldy: $STARTER_DIR"
+
       - name: React Native Android taslamasyny döret
         run: |
           npx @react-native-community/cli@latest init BulutTV --version 0.81.0 --skip-install
 
-      - name: ZIP-däki kodlary taslama geçir
+      - name: ZIP-däki kodlary geçirmek
+        shell: bash
         run: |
-          cp -R starter/src BulutTV/
-          cp starter/app.json BulutTV/
-          cp starter/index.js BulutTV/
-          cp starter/tsconfig.json BulutTV/
+          set -e
 
-          node -e "
+          cp -R "$STARTER_DIR/src" BulutTV/
+          cp "$STARTER_DIR/app.json" BulutTV/
+          cp "$STARTER_DIR/index.js" BulutTV/
+          cp "$STARTER_DIR/tsconfig.json" BulutTV/
+
+          node <<'NODE'
           const fs = require('fs');
-          const base = JSON.parse(fs.readFileSync('BulutTV/package.json'));
-          const extra = JSON.parse(fs.readFileSync('starter/package.json'));
-          base.dependencies = {...base.dependencies, ...extra.dependencies};
-          base.devDependencies = {...base.devDependencies, ...extra.devDependencies};
-          fs.writeFileSync('BulutTV/package.json', JSON.stringify(base, null, 2));
-          "
+
+          const basePath = 'BulutTV/package.json';
+          const extraPath = process.env.STARTER_DIR + '/package.json';
+
+          const base = JSON.parse(fs.readFileSync(basePath, 'utf8'));
+          const extra = JSON.parse(fs.readFileSync(extraPath, 'utf8'));
+
+          const reactVersion = base.dependencies.react;
+          const rnVersion = base.dependencies['react-native'];
+
+          base.dependencies = {
+            ...base.dependencies,
+            ...extra.dependencies
+          };
+
+          // React Native template wersiýalaryny sakla
+          base.dependencies.react = reactVersion;
+          base.dependencies['react-native'] = rnVersion;
+
+          fs.writeFileSync(
+            basePath,
+            JSON.stringify(base, null, 2) + '\n'
+          );
+
+          console.log('Package.json sazlandy.');
+          console.log('React:', reactVersion);
+          console.log('React Native:', rnVersion);
+          NODE
 
       - name: Paketleri gur
         working-directory: BulutTV
         run: npm install
 
+      - name: React Native Codegen düzedişi
+        working-directory: BulutTV
+        shell: bash
+        run: |
+          set -e
+
+          FILE="node_modules/@react-native/codegen/lib/parsers/typescript/components/commands.js"
+
+          if [ ! -f "$FILE" ]; then
+            echo "ERROR: Codegen faýly tapylmady!"
+            exit 1
+          fi
+
+          node <<'NODE'
+          const fs = require('fs');
+
+          const file = 'node_modules/@react-native/codegen/lib/parsers/typescript/components/commands.js';
+          let code = fs.readFileSync(file, 'utf8');
+
+          const oldText =
+            "firstParam.typeAnnotation.typeName.right?.name === 'ElementRef'";
+
+          const newText =
+            "(firstParam.typeAnnotation.typeName.right?.name === 'ElementRef' || firstParam.typeAnnotation.typeName.right?.name === 'ComponentRef')";
+
+          if (code.includes(newText)) {
+            console.log('Codegen düzedişi eýýäm bar.');
+          } else if (code.includes(oldText)) {
+            code = code.replace(oldText, newText);
+            fs.writeFileSync(file, code);
+            console.log('Codegen düzedişi üstünlikli ulanyldy.');
+          } else {
+            throw new Error('Codegen çeşmesinde garaşylan setir tapylmady.');
+          }
+          NODE
+
       - name: Android APK ýygnamak
         working-directory: BulutTV/android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew --no-daemon assembleDebug
 
-      - name: APK faýlyny sakla
+      - name: APK faýlyny barlamak
+        run: |
+          APK="BulutTV/android/app/build/outputs/apk/debug/app-debug.apk"
+
+          if [ ! -f "$APK" ]; then
+            echo "ERROR: APK faýly döredilmedi!"
+            exit 1
+          fi
+
+          ls -lh "$APK"
+
+      - name: APK faýlyny saklamak
         uses: actions/upload-artifact@v4
         with:
           name: Bulut-TV-APK
           path: BulutTV/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
