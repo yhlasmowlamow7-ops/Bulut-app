@@ -1,9 +1,188 @@
+
+name: Bulut TV APK Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
 permissions:
   contents: write
 
-# ... build ädiminden soň:
-      - name: Release
+jobs:
+  build:
+    name: Build Bulut TV APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: GitHub repository-ni ac
+        uses: actions/checkout@v4
+
+      - name: Node.js sazla
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Java 17 sazla
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: ZIP fayly barla we ac
+        run: |
+          if [ ! -f "Bulut-TV-starter.zip" ]; then
+            echo "Bulut-TV-starter.zip tapylmady!"
+            exit 1
+          fi
+
+          mkdir -p starter
+          unzip -q Bulut-TV-starter.zip -d starter
+
+      - name: React Native proyektini tap
+        run: |
+          APP_DIR=""
+
+          while IFS= read -r file; do
+            dir="$(dirname "$file")"
+
+            if [ -d "$dir/src" ] &&
+               [ -f "$dir/app.json" ] &&
+               [ -f "$dir/index.js" ]; then
+              APP_DIR="$dir"
+              break
+            fi
+          done < <(find starter -name package.json -not -path '*/node_modules/*')
+
+          if [ -z "$APP_DIR" ]; then
+            echo "React Native proyekt tapylmady!"
+            exit 1
+          fi
+
+          echo "APP_DIR=$APP_DIR" >> "$GITHUB_ENV"
+          echo "Proyekt tapyldy: $APP_DIR"
+
+      - name: React Native Android proyektini dore
+        run: |
+          npx @react-native-community/cli@latest init BulutTV \
+            --version 0.81.0 \
+            --skip-install
+
+      - name: ZIP-daki fayllary kopirle
+        run: |
+          rsync -a \
+            --exclude='android/' \
+            --exclude='ios/' \
+            --exclude='node_modules/' \
+            --exclude='package.json' \
+            "$APP_DIR/" BulutTV/
+
+      - name: Dependencies birlesdir
+        run: |
+          node <<'NODE'
+          const fs = require("fs");
+
+          const generated = JSON.parse(
+            fs.readFileSync("BulutTV/package.json", "utf8")
+          );
+
+          const original = JSON.parse(
+            fs.readFileSync(process.env.APP_DIR + "/package.json", "utf8")
+          );
+
+          for (const section of ["dependencies", "devDependencies"]) {
+            generated[section] = generated[section] || {};
+
+            for (const [name, version] of Object.entries(original[section] || {})) {
+              if (
+                name === "react" ||
+                name === "react-native"
+              ) continue;
+
+              generated[section][name] = version;
+            }
+          }
+
+          generated.scripts = {
+            ...generated.scripts,
+            ...(original.scripts || {})
+          };
+
+          fs.writeFileSync(
+            "BulutTV/package.json",
+            JSON.stringify(generated, null, 2)
+          );
+          NODE
+
+      - name: Android minSdkVersion 26 sazla
+        run: |
+          python3 <<'PY'
+          import re
+          from pathlib import Path
+
+          files = [
+              Path("BulutTV/android/build.gradle"),
+              Path("BulutTV/android/app/build.gradle")
+          ]
+
+          for file in files:
+              if not file.exists():
+                  continue
+
+              text = file.read_text()
+
+              text = re.sub(
+                  r'(\bminSdkVersion\s*=\s*)\d+',
+                  r'\g<1>26',
+                  text
+              )
+
+              text = re.sub(
+                  r'(\bminSdkVersion\s+)(?:rootProject\.ext\.minSdkVersion|\d+)',
+                  r'\g<1>26',
+                  text
+              )
+
+              file.write_text(text)
+
+          print("minSdkVersion sazlamasy tamamlandy")
+          PY
+
+      - name: NPM paketleri yukle
+        working-directory: BulutTV
+        run: npm install --legacy-peer-deps
+
+      - name: Android APK build et
+        working-directory: BulutTV/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: APK faylyny barla
+        run: |
+          APK="BulutTV/android/app/build/outputs/apk/debug/app-debug.apk"
+
+          if [ ! -f "$APK" ]; then
+            echo "APK döredilmedi!"
+            exit 1
+          fi
+
+          ls -lh "$APK"
+
+      - name: APK Artifacts sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bulut-TV-APK
+          path: BulutTV/android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 14
+
+      - name: GitHub Release dore
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          files: app/build/outputs/apk/debug/app-debug.apk
+          name: Bulut TV Build ${{ github.run_number }}
+          files: BulutTV/android/app/build/outputs/apk/debug/app-debug.apk
+          make_latest: true
+          fail_on_unmatched_files: true
