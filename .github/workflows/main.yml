@@ -17,36 +17,39 @@ jobs:
     timeout-minutes: 60
 
     steps:
-      - name: GitHub repository-ni aç
+      # 1. GitHub repository
+      - name: GitHub repository-ni ac
         uses: actions/checkout@v4
 
+      # 2. Node.js
       - name: Node.js sazla
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
+      # 3. Java
       - name: Java sazla
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
-      - name: ZIP faýlyny barla we aç
+      # 4. ZIP barla we ac
+      - name: ZIP faylyny ac
         shell: bash
         run: |
           set -e
 
           if [ ! -f Bulut-TV-starter.zip ]; then
-            echo "ERROR: Bulut-TV-starter.zip tapylmady!"
+            echo "ZIP fayly tapylmady!"
             exit 1
           fi
 
           mkdir -p starter
           unzip -oq Bulut-TV-starter.zip -d starter
 
-          echo "ZIP üstünlikli açyldy."
-
-      - name: ZIP içindäki taslamany tap
+      # 5. Taslamany tap
+      - name: ZIP icinden taslamany tap
         shell: bash
         run: |
           set -e
@@ -67,7 +70,7 @@ jobs:
           done < <(find starter -name package.json -not -path '*/node_modules/*')
 
           if [ -z "$STARTER_DIR" ]; then
-            echo "ERROR: Taslamanyň zerur faýllary tapylmady!"
+            echo "Taslama tapylmady!"
             find starter -maxdepth 5 -type f
             exit 1
           fi
@@ -75,11 +78,15 @@ jobs:
           echo "STARTER_DIR=$STARTER_DIR" >> "$GITHUB_ENV"
           echo "Taslama tapyldy: $STARTER_DIR"
 
-      - name: React Native taslamasyny döret
+      # 6. React Native
+      - name: React Native taslamasyny dore
         run: |
-          npx @react-native-community/cli@latest init BulutTV --version 0.81.0 --skip-install
+          npx @react-native-community/cli@20 init BulutTV \
+            --version 0.81.0 \
+            --skip-install
 
-      - name: ZIP kodlaryny geçirmek
+      # 7. ZIP kodlaryny gecir
+      - name: ZIP kodlaryny gecir
         shell: bash
         run: |
           set -e
@@ -126,33 +133,65 @@ jobs:
             basePath,
             JSON.stringify(base, null, 2) + '\n'
           );
-
-          console.log('Paketler sazlandy.');
           NODE
 
+      # 8. Android SDK 26 FIX
+      - name: Android minSdkVersion 26 duzet
+        working-directory: BulutTV
+        shell: bash
+        run: |
+          set -e
+
+          node <<'NODE'
+          const fs = require('fs');
+
+          const file = 'android/app/build.gradle';
+
+          let gradle = fs.readFileSync(file, 'utf8');
+
+          if (!gradle.includes('minSdkVersion')) {
+            throw new Error('minSdkVersion tapylmady!');
+          }
+
+          gradle = gradle.replace(
+            /minSdkVersion\s+.*$/,
+            'minSdkVersion 26'
+          );
+
+          fs.writeFileSync(file, gradle);
+
+          console.log('Android minSdkVersion = 26');
+          NODE
+
+      # 9. Paketleri gur
       - name: Paketleri gur
         working-directory: BulutTV
         run: |
           npm install --legacy-peer-deps
 
-      - name: Android APK ýygnamak
+      # 10. APK build
+      - name: Android APK yygna
         working-directory: BulutTV/android
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug
 
-      - name: APK faýlyny barla
+      # 11. APK barla
+      - name: APK faylyny barla
+        shell: bash
         run: |
           APK="BulutTV/android/app/build/outputs/apk/debug/app-debug.apk"
 
           if [ ! -f "$APK" ]; then
-            echo "ERROR: APK döredilmedi!"
+            echo "APK dorelmadi!"
             exit 1
           fi
 
+          echo "APK üstünlikli döredildi!"
           ls -lh "$APK"
 
-      - name: APK faýlyny sakla
+      # 12. APK yukle
+      - name: APK faylyny sakla
         uses: actions/upload-artifact@v4
         with:
           name: Bulut-TV-APK
