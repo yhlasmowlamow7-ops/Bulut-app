@@ -16,6 +16,12 @@ jobs:
           git add channels.json users.json
           git diff --cached --quiet || { git commit -m data; git push; }
           echo -n "$GITHUB_REPOSITORY/$GITHUB_REF_NAME" > /tmp/src/app/src/main/assets/repo.txt
+      - name: logos
+        run: |
+          mkdir -p /tmp/src/app/src/main/assets/logos
+          jq -r '.[] | select(.logo) | .id + " " + .logo' channels.json | while read -r id url; do
+            curl -fsL -m 20 -A Mozilla/5.0 -o "/tmp/src/app/src/main/assets/logos/$id" "$url" || curl -fsL -m 20 -G -o "/tmp/src/app/src/main/assets/logos/$id" "https://images1-focus-opensocial.googleusercontent.com/gadgets/proxy?container=focus" --data-urlencode "url=$url" || echo "logo yok: $id"
+          done
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
       - uses: gradle/actions/setup-gradle@v4
