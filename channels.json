@@ -14,7 +14,7 @@
   "country": "tm",
   "category": "Umumy",
   "logo": "https://i.imgur.com/D7RBtZ2.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDAxLm0zdTg&s=70cdb0042ad025da643b3f5adc15623f&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
   "pinned": true
  },
  {
@@ -31,7 +31,7 @@
   "country": "tm",
   "category": "Bilim",
   "logo": "https://i.imgur.com/QVWBNGM.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDAyLm0zdTg&s=f123eba7638eb9842ee1456defca38dc&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch002.m3u8",
   "pinned": true
  },
  {
@@ -74,7 +74,7 @@
   "country": "tm",
   "category": "Medeniýet",
   "logo": "https://i.imgur.com/pWbJzr9.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDAzLm0zdTg&s=4a8cff7360b5c9f9138f6427b8094401&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch003.m3u8",
   "pinned": true
  },
  {
@@ -101,7 +101,7 @@
   "country": "tm",
   "category": "Umumy",
   "logo": "https://i.imgur.com/iBBpBx4.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDA3Lm0zdTg&s=4c44e9f0638550e42782d31e3f5c4d50&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
   "pinned": true
  },
  {
@@ -110,7 +110,7 @@
   "country": "tm",
   "category": "Aýdym-saz",
   "logo": "https://i.imgur.com/Ap7l2jC.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDA1Lm0zdTg&s=49578114eccbb29c23d12dfc6964845d&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
   "pinned": true
  },
  {
@@ -152,7 +152,7 @@
   "country": "tm",
   "category": "Sport",
   "logo": "https://i.imgur.com/n6vITLu.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDA0Lm0zdTg&s=f995d3fa6f389860403708178088f7d1&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
+  "url": "https://alpha.tv.online.tm/hls/ch004.m3u8"
  },
  {
   "id": "asgabat-tm",
@@ -160,7 +160,7 @@
   "country": "tm",
   "category": "Umumy",
   "logo": "https://i.imgur.com/EzjR1vo.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDA2Lm0zdTg&s=14108045dea8ff6a05ebd682032d2d65&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch006.m3u8",
   "pinned": true
  },
  {
@@ -185,7 +185,7 @@
   "country": "tm",
   "category": "Umumy",
   "logo": "https://i.imgur.com/JdEb4Ug.png",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9hbHBoYS50di5vbmxpbmUudG0vaGxzL2NoMDAwLm0zdTg&s=113edbde895f0a6a922053097e2f4729&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd",
+  "url": "https://alpha.tv.online.tm/hls/ch000.m3u8",
   "pinned": true
  },
  {
