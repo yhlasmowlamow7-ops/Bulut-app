@@ -1,0 +1,568 @@
+[
+ {
+  "id": "zvezda-ru",
+  "name": "Звезда",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/4PAcpfM.png",
+  "url": "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "altynasyr-tm",
+  "name": "Altyn Asyr",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/D7RBtZ2.png",
+  "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "trt1-tr",
+  "name": "TRT 1",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=128",
+  "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+ },
+ {
+  "id": "yaslyk-tm",
+  "name": "Ýaşlyk",
+  "country": "tm",
+  "category": "Bilim",
+  "logo": "https://i.imgur.com/QVWBNGM.png",
+  "url": "https://alpha.tv.online.tm/hls/ch002.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "mir-ru",
+  "name": "МИР",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/AqWaJT8.png",
+  "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8"
+ },
+ {
+  "id": "atv-tr",
+  "name": "ATV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/HyVUwFC.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
+ },
+ {
+  "id": "mir24-ru",
+  "name": "МИР 24",
+  "country": "ru",
+  "category": "Habarlar",
+  "logo": "https://i.imgur.com/dj9c8Yd.png",
+  "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "kanald-tr",
+  "name": "Kanal D",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/9o1atM6.png",
+  "url": "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+  "pinned": true
+ },
+ {
+  "id": "miras-tm",
+  "name": "Miras",
+  "country": "tm",
+  "category": "Medeniýet",
+  "logo": "https://i.imgur.com/pWbJzr9.png",
+  "url": "https://alpha.tv.online.tm/hls/ch003.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "channelone-ru",
+  "name": "Первый канал",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/RUSX0rX.png",
+  "url": "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "startv-tr",
+  "name": "Star TV",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://i.imgur.com/9O3DHRB.png",
+  "url": "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5",
+  "pinned": true
+ },
+ {
+  "id": "turkmenistan-tm",
+  "name": "Türkmenistan",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/iBBpBx4.png",
+  "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "turkmenowazy-tm",
+  "name": "Türkmen Owazy",
+  "country": "tm",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/Ap7l2jC.png",
+  "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "c-mxhnqvmu",
+  "name": "Матч ТВ",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz8izp5D-KMy7-d6RH8IYcbgZUxTVCBrkSlu3ipeKlGg&s=10",
+  "url": "https://bulutsport.lovable.app/api/public/live/96ae92ca-7628-4db9-a9d5-e74819fc9e74.m3u8"
+ },
+ {
+  "id": "showtv-tr",
+  "name": "Show TV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/MxfjVr1.png",
+  "url": "https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558"
+ },
+ {
+  "id": "ahaber-tr",
+  "name": "A Haber",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "c-mxe92fgt",
+  "name": "НТВ Сериал",
+  "country": "ru",
+  "category": "Seriallar",
+  "logo": "https://i.ibb.co/5XYKfyHg/file-00000000a548820a8dc79e913fdd3ed5.png",
+  "url": "https://cdn.ntv.ru/th_serial/playlist.m3u8"
+ },
+ {
+  "id": "turkmenistansport-tm",
+  "name": "Türkmenistan Sport",
+  "country": "tm",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/n6vITLu.png",
+  "url": "https://alpha.tv.online.tm/hls/ch004.m3u8"
+ },
+ {
+  "id": "asgabat-tm",
+  "name": "Aşgabat",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/EzjR1vo.png",
+  "url": "https://alpha.tv.online.tm/hls/ch006.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "ntv-ru",
+  "name": "НТВ",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/9r1BKzK.png",
+  "url": "https://cdn.ntv.ru/ntv1/playlist.m3u8"
+ },
+ {
+  "id": "now-tr",
+  "name": "NOW",
+  "country": "tr",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/5EYjWK7.png",
+  "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+ },
+ {
+  "id": "arkadagtv-tm",
+  "name": "Arkadag TV",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/JdEb4Ug.png",
+  "url": "https://alpha.tv.online.tm/hls/ch000.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "volga-ru",
+  "name": "Волга",
+  "country": "ru",
+  "category": "Beýlekiler",
+  "logo": "https://i.imgur.com/xHs1pr1.png",
+  "url": "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8"
+ },
+ {
+  "id": "kanal7avrupa-tr",
+  "name": "Kanal 7 Avrupa",
+  "country": "tr",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/wlfyj5l.png",
+  "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8"
+ },
+ {
+  "id": "volleyball-ru",
+  "name": "Волейбол",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://smotreshka.server-img.lfstrm.tv/images/media/59/20/592021ab74bddb93907e2b18997215a9.png",
+  "url": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
+ },
+ {
+  "id": "c-mxhga6kp",
+  "name": "Show MAX",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.ibb.co/Gv751PW6/file-000000002c84820aa36d53595a857a6d.png",
+  "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8"
+ },
+ {
+  "id": "360-ru",
+  "name": "360°",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/VTJqdoX.png",
+  "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8"
+ },
+ {
+  "id": "a2tv-tr",
+  "name": "A2TV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8"
+ },
+ {
+  "id": "kinoseriya-ru",
+  "name": "Киносерия",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.imgur.com/iao7zLZ.png",
+  "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+  "pinned": true
+ },
+ {
+  "id": "trtcocuk-tr",
+  "name": "TRT Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
+  "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "minikacocuk-tr",
+  "name": "Minika Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/VCywMTv.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "domkinopremium-ru",
+  "name": "Боевики",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.imgur.com/rJpQtvK.png",
+  "url": "https://live.antenna-tv.com/boeviki/index.m3u8"
+ },
+ {
+  "id": "minikago-tr",
+  "name": "Minika Go",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/qIoipDq.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "dorama-ru",
+  "name": "Дорама",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.imgur.com/ZH5LuXU.png",
+  "url": "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv"
+ },
+ {
+  "id": "moskva24-ru",
+  "name": "Москва 24",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/gXbUMVy.png",
+  "url": "https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58"
+ },
+ {
+  "id": "aspor-tr",
+  "name": "A Spor SD",
+  "country": "tr",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/ZhkZzLf.png",
+  "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
+ },
+ {
+  "id": "eurod-tr",
+  "name": "Euro D",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/x9kHsXo.png",
+  "url": "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "mmatvcom-ru",
+  "name": "ММА-ТВ",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/QhdxNsB.png",
+  "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
+ },
+ {
+  "id": "trtavaz-tr",
+  "name": "TRT Avaz",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://www.google.com/s2/favicons?domain=trtavaz.com.tr&sz=128",
+  "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "rbktv-ru",
+  "name": "РБК",
+  "country": "ru",
+  "category": "Ykdysadyýet",
+  "logo": "https://i.imgur.com/CwhmJby.png",
+  "url": "http://online-video.rbc.ru/online2/rbctv.m3u8"
+ },
+ {
+  "id": "trtdiyanetcocuk-tr",
+  "name": "TRT Diyanet Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/8PmXz9t.png",
+  "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "rutv-ru",
+  "name": "RU.TV",
+  "country": "ru",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/Z7HUU7V.png",
+  "url": "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
+ },
+ {
+  "id": "trthaber-tr",
+  "name": "TRT Haber",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://i.ibb.co/mrNZsLQb/trt-haber-transparent.png",
+  "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "sportivnyy-ru",
+  "name": "Спортивный",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/ujS6mMo.png",
+  "url": "https://live-3.otcnet.ru/sportivny/index.m3u8"
+ },
+ {
+  "id": "trtmuzik-tr",
+  "name": "TRT Muzik",
+  "country": "tr",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/JgUzRH8.png",
+  "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "starfamily-ru",
+  "name": "Star Family",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.imgur.com/eGuGHnZ.png",
+  "url": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
+ },
+ {
+  "id": "trtturk-tr",
+  "name": "TRT Turk",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",
+  "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "subbota-ru",
+  "name": "Суббота!",
+  "country": "ru",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/nsk8PpB.png",
+  "url": "https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https"
+ },
+ {
+  "id": "fontv-ru",
+  "name": "ФОН ТВ",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://play-lh.googleusercontent.com/J0YeRB884koVfecR2mp43Y2mbNtRVTSSOiq2U1gkITJ9IxzIM4VA71Rqbh3UlREI4mCnlxGHm4wxoujt5ZH1AQ",
+  "url": "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
+ },
+ {
+  "id": "haberturktv-tr",
+  "name": "Haberturk TV",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://i.imgur.com/6Tw3rUp.png",
+  "url": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8"
+ },
+ {
+  "id": "c-mxe94fxs",
+  "name": "кино HD",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5oyc-eQdXAxpRFwB3l0jAmp_4TlvG-nak95ufJtM1Hg&s=10",
+  "url": "https://live.antenna-tv.com/istoriya/index.m3u8"
+ },
+ {
+  "id": "htsportv-tr",
+  "name": "HTSpor TV",
+  "country": "tr",
+  "category": "Sport",
+  "logo": "https://www.htspor.com/images/manifest/social-share-logo.png",
+  "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web"
+ },
+ {
+  "id": "c-mxe8mqrx",
+  "name": "Кино 2000-х HD",
+  "country": "ru",
+  "category": "Goşulan",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpdF6Hif8T6Kjj99MVuFQFOADo6pY2QmV1mU2Ns4uCAw&s=10",
+  "url": "https://live.antenna-tv.com/2000s/index.m3u8"
+ },
+ {
+  "id": "ilketv-tr",
+  "name": "Ilke TV",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",
+  "url": "https://stream.ilketv.com.tr/hls/ilkecanli.m3u8"
+ },
+ {
+  "id": "c-mxe8hfof",
+  "name": "Комедии HD",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.ibb.co/NddRwF2p/file-000000005f8482109490394ac1bf867b.png",
+  "url": "https://live.antenna-tv.com/komedii/index.m3u8"
+ },
+ {
+  "id": "trtspor-tr",
+  "name": "TRT Spor",
+  "country": "tr",
+  "category": "Sport",
+  "logo": "https://www.google.com/s2/favicons?domain=trtspor.com.tr&sz=128",
+  "url": "https://trt.daioncdn.net/trtspor/master.m3u8?app=web&platform=trtspor"
+ },
+ {
+  "id": "c-mxe90aeo",
+  "name": "Ужасы HD",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://i.ibb.co/cXt9p0Zn/1796994448058.jpg",
+  "url": "https://live.antenna-tv.com/uzhasy/index.m3u8"
+ },
+ {
+  "id": "c-mxe960mg",
+  "name": "Фильмы",
+  "country": "ru",
+  "category": "Kino",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU4tD7gaZ_wy7jfGoKNMtMeI1wAQoameJ0H2GSUaDSGl_vEAQydo1Qnf0&s=10",
+  "url": "https://live.antenna-tv.com/katastrofy/index.m3u8"
+ },
+ {
+  "id": "u-ru",
+  "name": "Ю",
+  "country": "ru",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/KDZvt0Q.png",
+  "url": "https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https"
+ },
+ {
+  "id": "c-mxiz4p13",
+  "name": "Беларус 5",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://i.ibb.co/HphF5jwS/1796994658701.jpg",
+  "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8"
+ },
+ {
+  "id": "c-mxj0pttm",
+  "name": "Карусель",
+  "country": "ru",
+  "category": "Çagalar",
+  "logo": "https://i.ibb.co/bM38LpLc/1796994660912.jpg",
+  "url": "https://cdn4.skygo.mn/live/disk1/Karusel/HLSv3-FTA/Karusel.m3u8"
+ },
+ {
+  "id": "c-mxhfg1r7",
+  "name": "Mультики 1",
+  "country": "ru",
+  "category": "Çagalar",
+  "logo": "https://i.ibb.co/ksmfL0Rh/Screenshot-20261211-180937-Gallery.jpg",
+  "url": "https://live.antenna-tv.com/detskoe/index.m3u8"
+ },
+ {
+  "id": "c-mxj0z54m",
+  "name": "Мультик 2",
+  "country": "ru",
+  "category": "Çagalar",
+  "logo": "https://i.ibb.co/ksmfL0Rh/Screenshot-20261211-180937-Gallery.jpg?utm_source=chatgpt.com",
+  "url": "https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=c760o1HO0B1pQIDae9XTQg&e=2091270861&scheme=https"
+ },
+ {
+  "id": "c-mxhffa7i",
+  "name": "Мультик 3",
+  "country": "ru",
+  "category": "Çagalar",
+  "logo": "https://i.ibb.co/JTvJNSp/Screenshot-20261211-180935-Gallery.jpg",
+  "url": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8"
+ },
+ {
+  "id": "c-mxgeijbv",
+  "name": "CBC Sport",
+  "country": "az",
+  "category": "Sport",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmAVQ4kSmFEIdzoHG7SqD1HC4wYjhVfeTJ-iLr2th5g&s",
+  "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8"
+ },
+ {
+  "id": "c-mxheftzg",
+  "name": "Ictimai TV",
+  "country": "az",
+  "category": "Umumy",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxJY1vkye3oWY4bT7JTEcuty2B_nMUkliUiiS3I9eWTw&s=10",
+  "url": "https://operativmm.az/tvs/ictimai/stream6/index.m3u8"
+ },
+ {
+  "id": "c-mxgncr8f",
+  "name": "Persian sport",
+  "country": "ir",
+  "category": "Sport",
+  "url": "https://fighthls.persiana.live/hls/stream.m3u8"
+ },
+ {
+  "id": "c-mxbwpd52",
+  "name": "Persian Sport 1",
+  "country": "ir",
+  "category": "Sport",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCEdUwwPfFToo2V0kZfdQ-w-BuOwiRUFcygj-QACmAqQ&s=10",
+  "url": "https://stream.live12.ir/hls2/persiana.m3u8"
+ }
+]
