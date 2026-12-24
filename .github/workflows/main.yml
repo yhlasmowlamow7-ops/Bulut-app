@@ -1,0 +1,25 @@
+name: APK
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir /tmp/src
+          unzip -q "$(ls *.zip | head -1)" -d /tmp/src
+          for f in channels.json users.json; do [ -f $f ] || cp /tmp/src/$f .; done
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add channels.json users.json
+          git diff --cached --quiet || { git commit -m data; git push; }
+          echo -n "$GITHUB_REPOSITORY/$GITHUB_REF_NAME" > /tmp/src/app/src/main/assets/repo.txt
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 17}
+      - uses: gradle/actions/setup-gradle@v4
+        with: {gradle-version: '8.9'}
+      - run: cd /tmp/src && gradle assembleDebug
+      - uses: actions/upload-artifact@v4
+        with: {name: BulutTV, path: /tmp/src/app/build/outputs/apk/debug/app-debug.apk}
