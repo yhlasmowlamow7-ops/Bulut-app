@@ -503,38 +503,6 @@
   "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9uZ3Ryay5kYy5iZWx0ZWxlY29tLmJ5L25ndHJrL3NtaWw6YmVsYXJ1czUuc21pbC9wbGF5bGlzdC5tM3U4&s=093e66c0d577c73600e8848afdbdae31&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
  },
  {
-  "id": "c-mxj0pttm",
-  "name": "Карусель",
-  "country": "ru",
-  "category": "Çagalar",
-  "logo": "https://i.ibb.co/bM38LpLc/1796994660912.jpg",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9jZG40LnNreWdvLm1uL2xpdmUvZGlzazEvS2FydXNlbC9ITFN2My1GVEEvS2FydXNlbC5tM3U4&s=75e8e215951fbb1bb27a9f5b25975659&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
- },
- {
-  "id": "c-mxhfg1r7",
-  "name": "Mультики 1",
-  "country": "ru",
-  "category": "Çagalar",
-  "logo": "https://i.ibb.co/ksmfL0Rh/Screenshot-20261211-180937-Gallery.jpg",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9saXZlLmFudGVubmEtdHYuY29tL2RldHNrb2UvaW5kZXgubTN1OA&s=46dc8fad15b6c19b00dd62b902909378&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
- },
- {
-  "id": "c-mxj0z54m",
-  "name": "Мультик 2",
-  "country": "ru",
-  "category": "Çagalar",
-  "logo": "https://i.ibb.co/ksmfL0Rh/Screenshot-20261211-180937-Gallery.jpg?utm_source=chatgpt.com",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83NmRlMTMwMDdmZjgyYTAwMWY3ODZmMTQ4ZTlmZDM5YS9pbmRleC5tM3U4P3M9Yzc2MG8xSE8wQjFwUUlEYWU5WFRRZyZlPTIwOTEyNzA4NjEmc2NoZW1lPWh0dHBz&s=4a513244280bb41828ca1d3d4aeabf5f&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
- },
- {
-  "id": "c-mxhffa7i",
-  "name": "Мультик 3",
-  "country": "ru",
-  "category": "Çagalar",
-  "logo": "https://i.ibb.co/JTvJNSp/Screenshot-20261211-180935-Gallery.jpg",
-  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHJlYW0uc21vdHJpbS5ydS9obHMyL2Zhc3R0djA1L3BsYXlsaXN0XzMubTN1OA&s=a1b805e53b5800ad892cf1f68887824a&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
- },
- {
   "id": "c-mxgeijbv",
   "name": "CBC Sport",
   "country": "az",
@@ -564,5 +532,131 @@
   "category": "Sport",
   "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCEdUwwPfFToo2V0kZfdQ-w-BuOwiRUFcygj-QACmAqQ&s=10",
   "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHJlYW0ubGl2ZTEyLmlyL2hsczIvcGVyc2lhbmEubTN1OA&s=79ed545326f2fb329fa19803a80e2e1a&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
+ },
+ {
+  "id": "x0",
+  "name": "МУЛЬТ",
+  "country": "ru",
+  "logo": "https://www.google.com/s2/favicons?domain=multkanal.ru&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHIyLnR2Y29tLnV6LzEyMi9pbmRleC5tM3U4P3Rva2VuPWE0N2Y2OGE0MTA1MTljMjM2YWEyZDk3YWEyNTYzZjA3&s=89660ef3ba460c31724384b6770f1d0d&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x1",
+  "name": "Карусель",
+  "country": "ru",
+  "logo": "https://i.ibb.co/bM38LpLc/1796994660912.jpg",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzE2L2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=919de7e7e3c13971cecb23fffad28296&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x2",
+  "name": "Мультиландия",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHIyLnR2Y29tLnV6LzE3Ny9pbmRleC5tM3U4P3Rva2VuPWE0N2Y2OGE0MTA1MTljMjM2YWEyZDk3YWEyNTYzZjA3&s=db2bd8e84ec76a02823d157975d9f1e7&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x3",
+  "name": "СТС Kids",
+  "country": "ru",
+  "logo": "https://www.google.com/s2/favicons?domain=ctckids.ru&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHIyLnR2Y29tLnV6LzEzNS9pbmRleC5tM3U4P3Rva2VuPWE0N2Y2OGE0MTA1MTljMjM2YWEyZDk3YWEyNTYzZjA3&s=dc31d7c6e75ae006a74f4db345e1db5b&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x4",
+  "name": "В гостях у сказки",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHIyLnR2Y29tLnV6LzE1Mi9pbmRleC5tM3U4P3Rva2VuPWE0N2Y2OGE0MTA1MTljMjM2YWEyZDk3YWEyNTYzZjA3&s=b526593681ade59af56a8b16609fa097&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x5",
+  "name": "Детский мир",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzE0L2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=55be7e01d0159cec21d038e623c84b8a&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x6",
+  "name": "Мультфильмы 24/7",
+  "country": "ru",
+  "logo": "https://www.google.com/s2/favicons?domain=rutube.ru&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS83NmRlMTMwMDdmZjgyYTAwMWY3ODZmMTQ4ZTlmZDM5YS9pbmRleC5tM3U4P3M9Yzc2MG8xSE8wQjFwUUlEYWU5WFRRZyZlPTIwOTEyNzA4NjEmc2NoZW1lPWh0dHBz&s=7b0bc132d8cda736e1df5c4cf2d87ecb&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x7",
+  "name": "Zo'r TV",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=zortv.uz&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzIzL2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=72db61d652c84dd016caaec7a59569f7&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x8",
+  "name": "Sevimli TV",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=sevimli.tv&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzM4L2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=c1a8cc2e02d3319034bd7437745207c3&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x9",
+  "name": "Milliy TV",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=milliytv.uz&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzQwL2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=6e54059200f30b1ee240d2681b6fc1ad&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x10",
+  "name": "Bolajon",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=mtrk.uz&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzMwL2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=288af1119bdce0701208891892dc6c02&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x11",
+  "name": "O'zbekiston",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=mtrk.uz&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzI0L2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=dc8bd29ae5874135363519119220cc78&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x12",
+  "name": "O'zbekiston 24",
+  "country": "uz",
+  "logo": "https://www.google.com/s2/favicons?domain=uzbekistan24.uz&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9zdHI1LnR2Y29tLnV6LzQyL2luZGV4Lm0zdTg_dG9rZW49YTQ3ZjY4YTQxMDUxOWMyMzZhYTJkOTdhYTI1NjNmMDc&s=0c013008e87d3f4e7c00e0a028f8ce7b&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x13",
+  "name": "İdman TV",
+  "country": "az",
+  "logo": "https://www.google.com/s2/favicons?domain=idmantv.az&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9vcGVyYXRpdm1tLmF6L3R2cy9pZG1hbi9zdHJlYW00L2luZGV4Lm0zdTg&s=6bc1facb0917e07347aea9f7391d7603&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x14",
+  "name": "Az TV",
+  "country": "az",
+  "logo": "https://www.google.com/s2/favicons?domain=aztv.az&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9vcGVyYXRpdm1tLmF6L3R2cy9hei9zdHJlYW05L2luZGV4Lm0zdTg&s=2c7c937c2208e647977285ecca633da6&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x15",
+  "name": "Space TV",
+  "country": "az",
+  "logo": "https://www.google.com/s2/favicons?domain=spacetv.az&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9vcGVyYXRpdm1tLmF6L3R2cy9zcGFjZS9zdHJlYW04L2luZGV4Lm0zdTg&s=04294c64c0f9268317fd4a59071bbe62&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x16",
+  "name": "Baku TV",
+  "country": "az",
+  "logo": "https://www.google.com/s2/favicons?domain=baku.tv&sz=128",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9ydG1wLmJha3UudHYvaGxzL2Jha3V0di5tM3U4&s=11932013c5506425a9498fefdd1a1832&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+ },
+ {
+  "id": "x17",
+  "name": "Kanal S",
+  "country": "az",
+  "logo": "",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9saXZlcy5hdHYuYXo6NTQ0My9LQU5BTC1TL3N0cmVhbXMva2FuYWxzLm0zdTg&s=6d0a64cda0e025014521f4376c3404cc&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
  }
 ]
