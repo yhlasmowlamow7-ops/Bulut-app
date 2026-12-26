@@ -115,11 +115,11 @@
   },
   {
     "id": "c-mxhnqvmu",
-    "name": "Матч ТВ (bulutsport)",
+    "name": "Матч ТВ",
     "country": "ru",
     "category": "Sport",
     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz8izp5D-KMy7-d6RH8IYcbgZUxTVCBrkSlu3ipeKlGg&s=10",
-    "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cDovL3R2LnR1dmEucnUvbWFjaHR2L2luZGV4Lm0zdTg&s=34b9eabcdd8132e1f52fdb446ac56120&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+    "url": "https://bulutsport.lovable.app/api/public/live/96ae92ca-7628-4db9-a9d5-e74819fc9e74.m3u8"
   },
   {
     "id": "showtv-tr",
