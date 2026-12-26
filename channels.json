@@ -787,4 +787,12 @@
     "logo": "",
     "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9ibC5ydXR1YmUucnUvbGl2ZXN0cmVhbS9mYWE5MzQzODViODNmOWU4YTkyZjU0ODRkZWZhZTVmYS9pbmRleC5tM3U4P3M9dFZWZjh3NFA0dWlhQ2VHVXNMNEoxQSZlPTIwOTEyNzA4NTgmc2NoZW1lPWh0dHBz&s=1ce8b2656d4a8ec5a61f58dd98e78da8&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
   }
-]
+  {
+    "id": "otr-hd",
+    "name": "ОТР HD (AAC)",
+    "country": "ru",
+    "category": "Umumy",
+    "logo": "",
+    "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly92b2QudHV2YS5ydS9mcmlkYXkvaW5kZXgubTN1OA&s=3279018f5a192bead3c5346280245e0c&d=7c199e07-0e3b-4c62-af21-b973f0b9e736"
+  }
+    ]
