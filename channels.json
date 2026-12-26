@@ -17,6 +17,13 @@
   "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
   "pinned": true
  },
+  {
+  "id": "cartoon-network-tr",
+  "name": "Cartoon Network",
+  "country": "tr",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/zpj9byxy6x7e.m3u8"
+  }
  {
   "id": "trt1-tr",
   "name": "TRT 1",
