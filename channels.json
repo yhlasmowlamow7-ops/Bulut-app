@@ -1,0 +1,400 @@
+[
+ {
+  "id": "zvezda-ru",
+  "name": "Звезда",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/4PAcpfM.png",
+  "url": "https://bulut.lovable.app/api/public/hls/88p7qseet90z.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "altynasyr-tm",
+  "name": "Altyn Asyr",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/D7RBtZ2.png",
+  "url": "https://alpha.tv.online.tm/hls/ch001.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "trt1-tr",
+  "name": "TRT 1",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://www.google.com/s2/favicons?domain=trt1.com.tr&sz=128",
+  "url": "https://bulut.lovable.app/api/public/hls/5qsri2k4kqnp.m3u8"
+ },
+ {
+  "id": "yaslyk-tm",
+  "name": "Ýaşlyk",
+  "country": "tm",
+  "category": "Bilim",
+  "logo": "https://i.imgur.com/QVWBNGM.png",
+  "url": "https://alpha.tv.online.tm/hls/ch002.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "mir-ru",
+  "name": "МИР",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/AqWaJT8.png",
+  "url": "https://bulut.lovable.app/api/public/hls/nnie0mbz3n5t.m3u8"
+ },
+ {
+  "id": "atv-tr",
+  "name": "ATV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/HyVUwFC.png",
+  "url": "https://bulut.lovable.app/api/public/hls/fh3omnfo0yw1.m3u8"
+ },
+ {
+  "id": "mir24-ru",
+  "name": "МИР 24",
+  "country": "ru",
+  "category": "Habarlar",
+  "logo": "https://i.imgur.com/dj9c8Yd.png",
+  "url": "https://bulut.lovable.app/api/public/hls/iaw7fpntv1so.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "kanald-tr",
+  "name": "Kanal D",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/9o1atM6.png",
+  "url": "https://bulut.lovable.app/api/public/hls/3oo8myber5c8.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "miras-tm",
+  "name": "Miras",
+  "country": "tm",
+  "category": "Medeniýet",
+  "logo": "https://i.imgur.com/pWbJzr9.png",
+  "url": "https://alpha.tv.online.tm/hls/ch003.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "startv-tr",
+  "name": "Star TV",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://i.imgur.com/9O3DHRB.png",
+  "url": "https://bulut.lovable.app/api/public/hls/dbuzkjrlhewd.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "turkmenistan-tm",
+  "name": "Türkmenistan",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/iBBpBx4.png",
+  "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "turkmenowazy-tm",
+  "name": "Türkmen Owazy",
+  "country": "tm",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/Ap7l2jC.png",
+  "url": "https://alpha.tv.online.tm/hls/ch005.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "c-mxhnqvmu",
+  "name": "Матч ТВ",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz8izp5D-KMy7-d6RH8IYcbgZUxTVCBrkSlu3ipeKlGg&s=10",
+  "url": "https://bulut-tv.lovable.app/api/public/hls?u=aHR0cHM6Ly9idWx1dHNwb3J0LmxvdmFibGUuYXBwL2FwaS9wdWJsaWMvbGl2ZS85NmFlOTJjYS03NjI4LTRkYjktYTlkNS1lNzQ4MTlmYzllNzQubTN1OA&s=055acd01127dd4c5b644f4e23639e89c&d=3b240652-9b57-4f48-af7c-6b51b5bd57cd"
+ },
+ {
+  "id": "showtv-tr",
+  "name": "Show TV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/MxfjVr1.png",
+  "url": "https://bulut.lovable.app/api/public/hls/t6kk3t3acu2f.m3u8"
+ },
+ {
+  "id": "ahaber-tr",
+  "name": "A Haber",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+  "url": "https://bulut.lovable.app/api/public/hls/q937hlhto4s9.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "c-mxe92fgt",
+  "name": "НТВ Сериал",
+  "country": "ru",
+  "category": "Seriallar",
+  "logo": "https://i.ibb.co/5XYKfyHg/file-00000000a548820a8dc79e913fdd3ed5.png",
+  "url": "https://bulut.lovable.app/api/public/hls/k6h1929plcdj.m3u8"
+ },
+ {
+  "id": "turkmenistansport-tm",
+  "name": "Türkmenistan Sport",
+  "country": "tm",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/n6vITLu.png",
+  "url": "https://alpha.tv.online.tm/hls/ch004.m3u8"
+ },
+ {
+  "id": "asgabat-tm",
+  "name": "Aşgabat",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/EzjR1vo.png",
+  "url": "https://alpha.tv.online.tm/hls/ch006.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "ntv-ru",
+  "name": "НТВ",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/9r1BKzK.png",
+  "url": "https://bulut.lovable.app/api/public/hls/d9a16uqy9nlp.m3u8"
+ },
+ {
+  "id": "now-tr",
+  "name": "NOW",
+  "country": "tr",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/5EYjWK7.png",
+  "url": "https://bulut.lovable.app/api/public/hls/jfsk0jgpxqo6.m3u8"
+ },
+ {
+  "id": "arkadagtv-tm",
+  "name": "Arkadag TV",
+  "country": "tm",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/JdEb4Ug.png",
+  "url": "https://alpha.tv.online.tm/hls/ch000.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "kanal7avrupa-tr",
+  "name": "Kanal 7 Avrupa",
+  "country": "tr",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/wlfyj5l.png",
+  "url": "https://bulut.lovable.app/api/public/hls/mm5vnb9y1cz5.m3u8"
+ },
+ {
+  "id": "c-mxhga6kp",
+  "name": "Show MAX",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://i.ibb.co/Gv751PW6/file-000000002c84820aa36d53595a857a6d.png",
+  "url": "https://bulut.lovable.app/api/public/hls/p8d5mrzu1pk3.m3u8"
+ },
+ {
+  "id": "a2tv-tr",
+  "name": "A2TV",
+  "country": "tr",
+  "category": "Umumy",
+  "logo": "https://iatv.tmgrup.com.tr/site/v2/a2tv/i/a2tv-logo.png",
+  "url": "https://bulut.lovable.app/api/public/hls/vutxcrymn6px.m3u8"
+ },
+ {
+  "id": "trtcocuk-tr",
+  "name": "TRT Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
+  "url": "https://bulut.lovable.app/api/public/hls/16keac926n1f.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "minikacocuk-tr",
+  "name": "Minika Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/VCywMTv.png",
+  "url": "https://bulut.lovable.app/api/public/hls/z3lc746lk7ly.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "minikago-tr",
+  "name": "Minika Go",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/qIoipDq.png",
+  "url": "https://bulut.lovable.app/api/public/hls/xrbp0v75ho38.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "moskva24-ru",
+  "name": "Москва 24",
+  "country": "ru",
+  "category": "Umumy",
+  "logo": "https://i.imgur.com/gXbUMVy.png",
+  "url": "https://bulut.lovable.app/api/public/hls/b1xejrltue7v.m3u8"
+ },
+ {
+  "id": "aspor-tr",
+  "name": "A Spor SD",
+  "country": "tr",
+  "category": "Sport",
+  "logo": "https://i.imgur.com/ZhkZzLf.png",
+  "url": "https://bulut.lovable.app/api/public/hls/e6waroynz6c1.m3u8"
+ },
+ {
+  "id": "trtavaz-tr",
+  "name": "TRT Avaz",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://www.google.com/s2/favicons?domain=trtavaz.com.tr&sz=128",
+  "url": "https://bulut.lovable.app/api/public/hls/19mrj9deinyq.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "rbktv-ru",
+  "name": "РБК",
+  "country": "ru",
+  "category": "Ykdysadyýet",
+  "logo": "https://i.imgur.com/CwhmJby.png",
+  "url": "https://bulut.lovable.app/api/public/hls/mag9kpknij7d.m3u8"
+ },
+ {
+  "id": "trtdiyanetcocuk-tr",
+  "name": "TRT Diyanet Cocuk",
+  "country": "tr",
+  "category": "Çagalar",
+  "logo": "https://i.imgur.com/8PmXz9t.png",
+  "url": "https://bulut.lovable.app/api/public/hls/t145024so6qi.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "rutv-ru",
+  "name": "RU.TV",
+  "country": "ru",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/Z7HUU7V.png",
+  "url": "https://bulut.lovable.app/api/public/hls/lfg5nan7cado.m3u8"
+ },
+ {
+  "id": "trthaber-tr",
+  "name": "TRT Haber",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://i.ibb.co/mrNZsLQb/trt-haber-transparent.png",
+  "url": "https://bulut.lovable.app/api/public/hls/5yp8b6932l9j.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "trtmuzik-tr",
+  "name": "TRT Muzik",
+  "country": "tr",
+  "category": "Aýdym-saz",
+  "logo": "https://i.imgur.com/JgUzRH8.png",
+  "url": "https://bulut.lovable.app/api/public/hls/45xi1mlun747.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "trtturk-tr",
+  "name": "TRT Turk",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/TRT_T%C3%BCrk_logo.svg/960px-TRT_T%C3%BCrk_logo.svg.png",
+  "url": "https://bulut.lovable.app/api/public/hls/n9ku556368bi.m3u8",
+  "pinned": true
+ },
+ {
+  "id": "subbota-ru",
+  "name": "Суббота!",
+  "country": "ru",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/nsk8PpB.png",
+  "url": "https://bulut.lovable.app/api/public/hls/ltxc3pr3xidh.m3u8"
+ },
+ {
+  "id": "haberturktv-tr",
+  "name": "Haberturk TV",
+  "country": "tr",
+  "category": "Habarlar",
+  "logo": "https://i.imgur.com/6Tw3rUp.png",
+  "url": "https://bulut.lovable.app/api/public/hls/jdxpagcx3eon.m3u8"
+ },
+ {
+  "id": "htsportv-tr",
+  "name": "HTSpor TV",
+  "country": "tr",
+  "category": "Sport",
+  "logo": "https://www.htspor.com/images/manifest/social-share-logo.png",
+  "url": "https://bulut.lovable.app/api/public/hls/mrzks5922wf1.m3u8"
+ },
+ {
+  "id": "ilketv-tr",
+  "name": "Ilke TV",
+  "country": "tr",
+  "category": "Beýlekiler",
+  "logo": "https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png",
+  "url": "https://bulut.lovable.app/api/public/hls/7y4jz5tdygu0.m3u8"
+ },
+ {
+  "id": "u-ru",
+  "name": "Ю",
+  "country": "ru",
+  "category": "Güýmenje",
+  "logo": "https://i.imgur.com/KDZvt0Q.png",
+  "url": "https://bulut.lovable.app/api/public/hls/5shdv6vsjvmo.m3u8"
+ },
+ {
+  "id": "c-mxiz4p13",
+  "name": "Беларус 5",
+  "country": "ru",
+  "category": "Sport",
+  "logo": "https://i.ibb.co/HphF5jwS/1796994658701.jpg",
+  "url": "https://bulut.lovable.app/api/public/hls/1brvxkaxwugu.m3u8"
+ },
+ {
+  "id": "y1",
+  "name": "ТНТ HD",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/2at7bcu1voth.m3u8"
+ },
+ {
+  "id": "y2",
+  "name": "ТВ-3 HD",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/uhws2ktowts9.m3u8"
+ },
+ {
+  "id": "y3",
+  "name": "Пятница! HD",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/b3ti35x817re.m3u8"
+ },
+ {
+  "id": "y4",
+  "name": "ОТР HD",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/ugtz1pl3zcky.m3u8"
+ },
+ {
+  "id": "y5",
+  "name": "ТВ Центр",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/tth2dekl0ihw.m3u8"
+ },
+ {
+  "id": "z0",
+  "name": "2x2",
+  "country": "ru",
+  "logo": "",
+  "url": "https://bulut.lovable.app/api/public/hls/z366ce2ocosw.m3u8"
+ }
+]
