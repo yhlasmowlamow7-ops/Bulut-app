@@ -16,6 +16,8 @@ jobs:
           git add channels.json users.json
           git diff --cached --quiet || { git commit -m data; git push; }
           echo -n "$GITHUB_REPOSITORY/$GITHUB_REF_NAME" > /tmp/src/app/src/main/assets/repo.txt
+      - name: use repo channels.json
+        run: jq -e 'length > 0 and all(.[]; .id and .name and .url)' channels.json && cp channels.json /tmp/src/app/src/main/assets/channels.json
       - name: logos
         run: |
           mkdir -p /tmp/src/app/src/main/assets/logos
@@ -33,8 +35,8 @@ jobs:
         with: {gradle-version: '8.9'}
       - run: cd /tmp/src && gradle assembleDebug
       - uses: actions/upload-artifact@v4
-        with: {name: BulutTV, path: /tmp/src/app/build/outputs/apk/debug/app-debug.apk}
+        with: {name: BulutTV, path: /tmp/src/app/build/outputs/apk/debug/*.apk}
       - name: release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "v${{ github.run_number }}" /tmp/src/app/build/outputs/apk/debug/app-debug.apk#BulutTV.apk --title "Bulut TV ${{ github.run_number }}"
+        run: gh release create "v${{ github.run_number }}" /tmp/src/app/build/outputs/apk/debug/*.apk --title "Bulut TV ${{ github.run_number }}"
