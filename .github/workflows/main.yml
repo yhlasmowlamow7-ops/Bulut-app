@@ -22,6 +22,11 @@ jobs:
           jq -r '.[] | select(.logo) | .id + " " + .logo' /tmp/src/app/src/main/assets/channels.json | while read -r id url; do
             curl -fsL -m 20 -A Mozilla/5.0 -o "/tmp/src/app/src/main/assets/logos/$id" "$url" || curl -fsL -m 20 -G -o "/tmp/src/app/src/main/assets/logos/$id" "https://images1-focus-opensocial.googleusercontent.com/gadgets/proxy?container=focus" --data-urlencode "url=$url" || echo "logo yok: $id"
           done
+      - name: hide channels
+        run: |
+          cd /tmp/src/app/src/main/assets
+          python3 -c "k=b'BulutTV-2027';d=open('channels.json','rb').read();open('channels.bin','wb').write(bytes(b^k[i%len(k)] for i,b in enumerate(d)))"
+          rm channels.json
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
       - uses: gradle/actions/setup-gradle@v4
